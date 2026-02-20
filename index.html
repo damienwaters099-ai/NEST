@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Straumann Touch Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-grid"></div>
+
+    <div class="app">
+
+      <main class="screen">
+        <section class="panel panel-home is-active" data-panel="home">
+          <div class="home-logo-wrap">
+            <img class="logo" src="assets/straumann-logo.svg" alt="Straumann" />
+          </div>
+          <div class="grid">
+            <button class="tile" data-target="anthogyr">Anthogyr</button>
+            <button class="tile" data-target="clearcorrect">ClearCorrect</button>
+            <button class="tile" data-target="neodent">Neodent</button>
+            <button class="tile" data-target="straumann">Straumann</button>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="anthogyr">
+          <div class="panel-head">
+            <img class="brand-logo" src="Anthogyr/Anthogyr.jpg" alt="Anthogyr" />
+          </div>
+          <div class="sub-grid">
+            <button class="sub-tile" data-target="video-player" data-src="Anthogyr/Virtual Tour Anthogyr.mp4" data-back="anthogyr">Video</button>
+            <button class="sub-tile" data-target="web-viewer" data-src="https://axiomx3.anthogyr.com/en/axiom/" data-back="anthogyr">Website</button>
+          </div>
+          <button class="back" data-target="home">Back</button>
+        </section>
+
+        <section class="panel" data-panel="clearcorrect">
+          <div class="panel-head">
+            <img class="brand-logo" src="ClearCorrect/Clearconnect.jpg" alt="ClearCorrect" />
+          </div>
+          <div class="sub-grid">
+            <button class="sub-tile" data-target="video-player" data-src="ClearCorrect/ClearCorrect Premier Aligner.mp4" data-back="clearcorrect">Video</button>
+            <button class="sub-tile" data-target="pdf-viewer" data-src="ClearCorrect/ClearCorrect Intro_page-0001.jpg" data-back="clearcorrect">PDF</button>
+          </div>
+          <button class="back" data-target="home">Back</button>
+        </section>
+
+        <section class="panel" data-panel="neodent">
+          <div class="panel-head">
+            <img class="brand-logo" src="Neodent/Neodent.jpg" alt="Neodent" />
+          </div>
+          <div class="sub-grid">
+            <button class="sub-tile" data-target="video-player" data-src="Neodent/Grand Morse Try-in Kit.mp4" data-back="neodent">Video</button>
+            <button class="sub-tile" data-target="pdf-viewer" data-src="Neodent/Neodent Controlsystem brochure_page-0001.jpg" data-back="neodent">PDF</button>
+          </div>
+          <button class="back" data-target="home">Back</button>
+        </section>
+
+        <section class="panel" data-panel="straumann">
+          <div class="panel-head">
+            <img class="brand-logo" src="Straumann/Straumann.jpg" alt="Straumann" />
+          </div>
+          <div class="sub-grid">
+            <button class="sub-tile" data-target="video-player" data-src="Straumann/V0126-EN.mp4" data-back="straumann">Video</button>
+            <button class="sub-tile" data-target="pdf-viewer" data-src="Straumann/Biomaterials Brochure_page-0001.jpg" data-back="straumann">PDF</button>
+            <button class="sub-tile" data-target="web-viewer" data-src="https://www.straumann.com/gb/en/dental-professionals.html?sort=relevance" data-back="straumann">Website</button>
+          </div>
+          <button class="back" data-target="home">Back</button>
+        </section>
+      </main>
+    </div>
+
+    <!-- Image viewer overlay -->
+    <div class="media-overlay" id="img-overlay">
+      <img id="overlay-img" src="" alt="" />
+      <button class="video-back" id="img-back">Back</button>
+    </div>
+
+    <!-- Video player overlay -->
+    <div class="media-overlay" id="vid-overlay">
+      <video id="overlay-vid" autoplay playsinline></video>
+      <button class="video-back" id="vid-back">Back</button>
+    </div>
+
+    <!-- Website overlay -->
+    <div class="media-overlay web-overlay" id="web-overlay">
+      <iframe id="overlay-web" src="" allowfullscreen></iframe>
+      <button class="video-back" id="web-back">Back</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
